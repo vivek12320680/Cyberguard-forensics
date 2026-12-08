@@ -2,8 +2,8 @@
 // Runs directly in popup.html (zero dependency on service worker wakeup) and in background.js.
 
 (function (globalScope) {
-  const API_BASE = 'http://localhost:5000/api';
-  const HEALTH_URL = 'http://localhost:5000/health';
+  const API_BASE = 'https://cyberguard-backend-ctrz.onrender.com/api';
+  const HEALTH_URL = 'https://cyberguard-backend-ctrz.onrender.com/health';
   const STORAGE_KEYS = {
     TOKEN: 'cyberguard_token',
     REFRESH_TOKEN: 'cyberguard_refresh_token',

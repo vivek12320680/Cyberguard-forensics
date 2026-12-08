@@ -9,8 +9,7 @@
     "scripting"
   ],
   "host_permissions": [
-    "http://localhost:5000/*",
-    "http://127.0.0.1:5000/*",
+    "https://cyberguard-backend-ctrz.onrender.com/*",
     "https://mail.google.com/*"
   ],
   "action": {

@@ -1,4 +1,4 @@
-const WEB_BASE = 'http://localhost:3000';
+const WEB_BASE = 'https://cyberguard-forensics.onrender.com';
 
 document.addEventListener('DOMContentLoaded', async () => {
   const statusEl = document.getElementById('connectionStatus');

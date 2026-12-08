@@ -413,7 +413,7 @@ function showThreatBanner(analysis) {
   disclaimer.textContent = 'Deterministic evidence score, not an accuracy percentage. Gmail page scans may not include full mail authentication headers.';
 
   const dossierLink = document.createElement('a');
-  dossierLink.href = `http://localhost:3000/analysis/${encodeURIComponent(analysis._id)}`;
+  dossierLink.href = `https://cyberguard-forensics.onrender.com/analysis/${encodeURIComponent(analysis._id)}`;
   dossierLink.target = '_blank';
   dossierLink.rel = 'noopener noreferrer';
   dossierLink.style.cssText = 'color:#2563eb; font-weight:600; text-decoration:none; font-size:11px;';
