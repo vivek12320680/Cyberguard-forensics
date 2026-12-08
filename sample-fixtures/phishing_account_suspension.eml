@@ -1,0 +1,36 @@
+From: "PayPal Security Support" <security@paypal-verification-alert.com>
+To: victim.user@corporate.org
+Subject: CRITICAL: Immediate Account Suspension - Security Violation Detected
+Date: Wed, 21 Oct 2026 14:15:20 +0000
+Message-ID: <20261021141520.89124.paypal@alert-server.com>
+Return-Path: <bounce@unauthorized-mailer-node.net>
+Reply-To: dispute-center@paypa1-recovery.ru
+Received: from mail-relay.unauthorized-mailer-node.net ([185.220.101.5])
+	by mx.corporate.org with ESMTP id m1852201015
+	for <victim.user@corporate.org>; Wed, 21 Oct 2026 14:15:22 +0000
+Received-SPF: fail (mx.corporate.org: domain of paypal-verification-alert.com does not designate 185.220.101.5 as permitted sender)
+Authentication-Results: mx.corporate.org;
+	spf=fail (sender IP is 185.220.101.5) smtp.mailfrom=bounce@unauthorized-mailer-node.net;
+	dkim=fail header.d=paypal-verification-alert.com;
+	dmarc=fail (p=none dis=none) header.from=paypal-verification-alert.com
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<!DOCTYPE html>
+<html>
+<body>
+<div style="font-family: Arial, sans-serif; max-width: 600px; padding: 20px;">
+  <h2 style="color: #c00;">URGENT: Your PayPal Account Has Been Suspended</h2>
+  <p>Dear Customer,</p>
+  <p>We detected multiple unauthorized login attempts originating from an unknown IP in Moscow, Russia. To protect your financial assets, your account features have been temporarily restricted within 24 hours.</p>
+  <p><strong>Failure to verify your identity immediately will result in permanent account termination and forfeiture of pending balances.</strong></p>
+  <p style="margin: 30px 0;">
+    <a href="http://185.220.101.5/sec/login?token=8923fae9" style="background-color: #0070ba; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: bold;">
+      https://www.paypal.com/signin/restore-account
+    </a>
+  </p>
+  <p>Verify your password and billing credentials promptly to prevent account loss.</p>
+  <p>PayPal Fraud Prevention Department</p>
+</div>
+</body>
+</html>

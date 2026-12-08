@@ -1,0 +1,35 @@
+From: "Cloud Security Weekly" <news@cloudsec-weekly.org>
+To: analyst@corporate.org
+Subject: Cloud Security Weekly Digest #142: Zero Trust Architecture Patterns
+Date: Wed, 21 Oct 2026 08:00:00 +0000
+Message-ID: <digest.142.2026@cloudsec-weekly.org>
+Return-Path: <bounces@cloudsec-weekly.org>
+Reply-To: feedback@cloudsec-weekly.org
+Received: from mail-relay.google.com ([209.85.220.41])
+	by mx.corporate.org with ESMTPS id goog9921
+	for <analyst@corporate.org>; Wed, 21 Oct 2026 08:00:02 +0000
+Received-SPF: pass (mx.corporate.org: domain of cloudsec-weekly.org designates 209.85.220.41 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=cloudsec-weekly.org; s=2026mail;
+	h=to:from:subject:date:message-id; bh=k2aF81920z=; b=M81923kjsld8192==
+Authentication-Results: mx.corporate.org;
+	spf=pass smtp.mailfrom=bounces@cloudsec-weekly.org;
+	dkim=pass header.d=cloudsec-weekly.org;
+	dmarc=pass (p=reject) header.from=cloudsec-weekly.org
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif; color: #333; line-height: 1.5;">
+  <h2>Cloud Security Weekly — Edition #142</h2>
+  <p>Welcome to this week's review of zero trust architecture, secure enclave computing, and identity governance.</p>
+  <ul>
+    <li><a href="https://cloudsec-weekly.org/articles/zero-trust-guide">Architecting Least-Privilege IAM Controls</a></li>
+    <li><a href="https://cloudsec-weekly.org/articles/ebpf-telemetry">Monitoring Kernel Syscalls with eBPF in Kubernetes</a></li>
+  </ul>
+  <hr>
+  <p style="font-size: 12px; color: #777;">
+    You are receiving this digest because you subscribed via our community portal. 
+    <a href="https://cloudsec-weekly.org/unsubscribe?id=99281">Unsubscribe here</a>.
+  </p>
+</body>
+</html>

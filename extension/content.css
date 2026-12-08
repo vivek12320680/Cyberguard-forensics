@@ -1,0 +1,8 @@
+#cyberguard-gmail-btn {
+  margin-left: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+#cyberguard-gmail-btn:hover {
+  background-color: rgba(37, 99, 235, 0.08);
+}

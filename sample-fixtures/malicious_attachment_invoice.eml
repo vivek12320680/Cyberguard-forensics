@@ -1,0 +1,29 @@
+From: "Global Billing Service" <billing@invoicing-portals-cdn.net>
+To: accounts.payable@corporate.org
+Subject: Overdue Notice: Outstanding Invoice INV-882910 Requires Immediate Settlement
+Date: Wed, 21 Oct 2026 09:20:10 +0000
+Message-ID: <9918239.invoicing@cdn-host.net>
+Received: from unknown-vps.leaseweb.net ([185.220.101.5])
+	by mx.corporate.org with ESMTP id inv0991;
+	Wed, 21 Oct 2026 09:20:12 +0000
+Received-SPF: softfail (mx.corporate.org: domain of invoicing-portals-cdn.net does not designate 185.220.101.5 as permitted sender)
+Authentication-Results: mx.corporate.org; spf=softfail; dkim=none
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_991823_10293847"
+
+------=_Part_991823_10293847
+Content-Type: text/plain; charset="UTF-8"
+
+Please find your overdue invoice INV-882910 attached below.
+Review the line items and settle remittance within 24 hours to avoid 15% delinquency interest penalties.
+
+Accounts Receivable Team
+------=_Part_991823_10293847
+Content-Type: application/octet-stream; name="Overdue_Invoice_INV9928.pdf.exe"
+Content-Disposition: attachment; filename="Overdue_Invoice_INV9928.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAyAAAAA4fug4AtAnNIbgBTM0hVGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9TIG1v
+ZGUuDQ0KJAAAAAAAAABQRQAATAEDAAAAAAAAAAAAAAAAAPAAAAAAAAAA
+------=_Part_991823_10293847--
