@@ -144,6 +144,7 @@ Open `http://localhost:3000`. All published container ports bind to loopback (`1
 | `ENABLE_TLS_INSPECTION` | No | Optional `true` flag to inspect live TLS certificates of extracted HTTPS URLs. |
 | `SMTP_ENABLED` | No | Set `true` only after configuring SMTP to enable self-service reset emails. |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | When email reset is enabled | SMTP transport configuration. For Gmail use `smtp.gmail.com:587`, `SMTP_SECURE=false`, a Google App Password, and a formatted sender such as `CyberGuard Forensics <your-gmail-address@gmail.com>`. |
+| `BREVO_API_KEY` | Optional (HTTPS email reset) | Optional Brevo transactional email API key (`https://api.brevo.com/v3/smtp/email` over HTTPS port `443`). Recommended on hosts like Render Free Tier where outbound SMTP ports (`25`/`465`/`587`) are blocked; uses `SMTP_FROM` (or `SMTP_USER`) as sender. |
 | `ENABLE_DEMO_SEEDING` | No | Explicit `true` only for `development` or `demo` mode. |
 | `DEMO_ADMIN_EMAIL`, `DEMO_ADMIN_PASSWORD` | For demo seeding | Unique local demo administrator account credentials. |
 | `DEMO_USER_EMAIL`, `DEMO_USER_PASSWORD` | Optional | Set both to create a local demo user. |

@@ -45,6 +45,7 @@ export const config = {
   SMTP_USER: process.env.SMTP_USER || '',
   SMTP_PASS: process.env.SMTP_PASS || '',
   SMTP_FROM: process.env.SMTP_FROM?.trim() || '',
+  BREVO_API_KEY: process.env.BREVO_API_KEY?.trim() || '',
   GEMINI_API_KEY: process.env.GEMINI_API_KEY?.trim() || '',
   GEMINI_MODEL: process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite'
 };
